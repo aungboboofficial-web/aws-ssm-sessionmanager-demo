@@ -1,0 +1,37 @@
+# Local .terraform directories
+**/.terraform/*
+
+# State files - never commit these, they contain account IDs and resource details
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files - often hold secrets
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# Saved plans
+*.tfplan
+
+# Editor / OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Note: .terraform.lock.hcl SHOULD be committed - it pins provider versions
+# so everyone gets the same ones. Do not add it here.
